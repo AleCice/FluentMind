@@ -3,6 +3,7 @@
   <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
     <Import Project="$(NuGetPackageRoot)microsoft.windows.sdk.buildtools/10.0.22621.2428/buildTransitive/Microsoft.Windows.SDK.BuildTools.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.windows.sdk.buildtools/10.0.22621.2428/buildTransitive/Microsoft.Windows.SDK.BuildTools.targets')" />
     <Import Project="$(NuGetPackageRoot)microsoft.windowsappsdk/1.4.231008000/buildTransitive/Microsoft.WindowsAppSDK.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.windowsappsdk/1.4.231008000/buildTransitive/Microsoft.WindowsAppSDK.targets')" />
+    <Import Project="$(NuGetPackageRoot)microsoft.graphics.win2d/1.0.5.1/build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets" Condition="Exists('$(NuGetPackageRoot)microsoft.graphics.win2d/1.0.5.1/build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets')" />
     <Import Project="$(NuGetPackageRoot)communitytoolkit.mvvm/8.2.2/buildTransitive/netstandard2.1/CommunityToolkit.Mvvm.targets" Condition="Exists('$(NuGetPackageRoot)communitytoolkit.mvvm/8.2.2/buildTransitive/netstandard2.1/CommunityToolkit.Mvvm.targets')" />
   </ImportGroup>
 </Project>

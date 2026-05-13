@@ -32,7 +32,7 @@ namespace MindMapApp
 
             // Services
             services.AddSingleton<IFileService, JsonFileService>();
-            services.AddSingleton<IMindMapLayoutService, BoundingBoxLayoutService>();
+            services.AddSingleton<IMindMapLayoutService, LogicChartLayoutService>();
 
             // ViewModels
             services.AddTransient<MainViewModel>();
