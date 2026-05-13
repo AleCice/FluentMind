@@ -1,0 +1,1 @@
+/app/MindMapApp/obj/x86/Debug/net8.0-windows10.0.19041.0/MindMapApp.csproj.AssemblyReference.cache

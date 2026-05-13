@@ -7,6 +7,7 @@
     xmlns:controls="using:MindMapApp.Controls"
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    xmlns:canvas="using:Microsoft.Graphics.Canvas.UI.Xaml"
     mc:Ignorable="d">
 
     <Grid>
@@ -16,9 +17,7 @@
                       ZoomMode="Enabled" MinZoomFactor="0.2" MaxZoomFactor="3.0">
 
             <Grid Background="#FAF9F8" Width="4000" Height="4000"> <!-- Large background to simulate infinite canvas -->
-                <!-- Subtle grid background could be drawn here via Custom Draw or ImageBrush -->
-
-                <controls:MapCanvas Nodes="{Binding Nodes}" Width="4000" Height="4000"/>
+                <controls:MapCanvas Nodes="{Binding Nodes}" ViewModel="{Binding}" Width="4000" Height="4000"/>
             </Grid>
         </ScrollViewer>
 

@@ -53,6 +53,35 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
+      "Microsoft.Graphics.Win2D/1.0.5.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.WindowsAppSDK": "1.0.4"
+        },
+        "compile": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "runtime": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "build": {
+          "build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets": {}
+        },
+        "runtimeTargets": {
+          "runtimes/win10-arm64/native/Microsoft.Graphics.Canvas.dll": {
+            "assetType": "native",
+            "rid": "win10-arm64"
+          },
+          "runtimes/win10-x64/native/Microsoft.Graphics.Canvas.dll": {
+            "assetType": "native",
+            "rid": "win10-x64"
+          },
+          "runtimes/win10-x86/native/Microsoft.Graphics.Canvas.dll": {
+            "assetType": "native",
+            "rid": "win10-x86"
+          }
+        }
+      },
       "Microsoft.Windows.SDK.BuildTools/10.0.22621.2428": {
         "type": "package",
         "build": {
@@ -210,6 +239,21 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
+      "Microsoft.Graphics.Win2D/1.0.5.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.WindowsAppSDK": "1.0.4"
+        },
+        "compile": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "runtime": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "build": {
+          "build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets": {}
+        }
+      },
       "Microsoft.Windows.SDK.BuildTools/10.0.22621.2428": {
         "type": "package",
         "build": {
@@ -353,6 +397,21 @@
           "buildTransitive/net6.0/_._": {}
         }
       },
+      "Microsoft.Graphics.Win2D/1.0.5.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.WindowsAppSDK": "1.0.4"
+        },
+        "compile": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "runtime": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "build": {
+          "build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets": {}
+        }
+      },
       "Microsoft.Windows.SDK.BuildTools/10.0.22621.2428": {
         "type": "package",
         "build": {
@@ -494,6 +553,21 @@
         },
         "build": {
           "buildTransitive/net6.0/_._": {}
+        }
+      },
+      "Microsoft.Graphics.Win2D/1.0.5.1": {
+        "type": "package",
+        "dependencies": {
+          "Microsoft.WindowsAppSDK": "1.0.4"
+        },
+        "compile": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "runtime": {
+          "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll": {}
+        },
+        "build": {
+          "build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets": {}
         }
       },
       "Microsoft.Windows.SDK.BuildTools/10.0.22621.2428": {
@@ -682,6 +756,36 @@
         "microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
         "microsoft.extensions.dependencyinjection.abstractions.nuspec",
         "useSharedDesignerContext.txt"
+      ]
+    },
+    "Microsoft.Graphics.Win2D/1.0.5.1": {
+      "sha512": "9DVEVvyQWWz8kqhsFBAx9Zv4KRIAcmxuT7kFpK1Fgh6czSiMB+CQW0DlhZXT44Mtv41FRXG47lhEv+7a2YyiLA==",
+      "type": "package",
+      "path": "microsoft.graphics.win2d/1.0.5.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Win2d.githash.txt",
+        "build/Win2D.common.targets",
+        "build/native/Microsoft.Graphics.Win2D.targets",
+        "build/net45/Microsoft.Graphics.Win2D.targets",
+        "build/net5.0-windows10.0.17763.0/Microsoft.Graphics.Win2D.targets",
+        "build/netcoreapp3.0/Microsoft.Graphics.Win2D.targets",
+        "build/win10/Microsoft.Graphics.Win2D.targets",
+        "icon.png",
+        "include/Microsoft.Graphics.Canvas.native.h",
+        "include/arm64/Microsoft.Graphics.Canvas.h",
+        "include/x64/Microsoft.Graphics.Canvas.h",
+        "include/x86/Microsoft.Graphics.Canvas.h",
+        "lib/net45/Microsoft.Graphics.Canvas.winmd",
+        "lib/net5.0-windows10.0.17763.0/Microsoft.Graphics.Canvas.Interop.dll",
+        "lib/netcoreapp3.0/Microsoft.Graphics.Canvas.winmd",
+        "lib/uap10.0/Microsoft.Graphics.Canvas.winmd",
+        "microsoft.graphics.win2d.1.0.5.1.nupkg.sha512",
+        "microsoft.graphics.win2d.nuspec",
+        "runtimes/win10-arm64/native/Microsoft.Graphics.Canvas.dll",
+        "runtimes/win10-x64/native/Microsoft.Graphics.Canvas.dll",
+        "runtimes/win10-x86/native/Microsoft.Graphics.Canvas.dll"
       ]
     },
     "Microsoft.Windows.SDK.BuildTools/10.0.22621.2428": {
@@ -1561,6 +1665,7 @@
     "net8.0-windows10.0.19041": [
       "CommunityToolkit.Mvvm >= 8.2.2",
       "Microsoft.Extensions.DependencyInjection >= 8.0.0",
+      "Microsoft.Graphics.Win2D >= 1.0.5.1",
       "Microsoft.Windows.SDK.BuildTools >= 10.0.22621.2428",
       "Microsoft.WindowsAppSDK >= 1.4.231008000",
       "Newtonsoft.Json >= 13.0.3"
@@ -1617,6 +1722,10 @@
           "Microsoft.Extensions.DependencyInjection": {
             "target": "Package",
             "version": "[8.0.0, )"
+          },
+          "Microsoft.Graphics.Win2D": {
+            "target": "Package",
+            "version": "[1.0.5.1, )"
           },
           "Microsoft.Windows.SDK.BuildTools": {
             "target": "Package",

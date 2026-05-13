@@ -29,6 +29,11 @@ namespace MindMapApp.Models
         [ObservableProperty]
         private string color;
 
+        [ObservableProperty]
+        private NodeShape shape;
+
+        public NodeModel Parent { get; set; }
+
         public ObservableCollection<NodeModel> Children { get; } = new ObservableCollection<NodeModel>();
 
         public NodeModel(string id, string text = "New Node")
@@ -38,6 +43,7 @@ namespace MindMapApp.Models
             Width = 120;
             Height = 60;
             Color = "#FF003366"; // Navy blue default
+            Shape = NodeShape.RoundedRectangle;
         }
     }
 }
